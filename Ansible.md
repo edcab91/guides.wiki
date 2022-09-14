@@ -13,5 +13,6 @@ En esta seccion tenemos pequeñas guias o tutoriales para implementar Ansible.
 * Package ansible -core instalado: 
 > ansible --version
 *Version Ansible: 
-> python3 -m pip shoe ansible
+> python3 -m pip show ansible
+
 
