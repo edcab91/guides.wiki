@@ -15,4 +15,9 @@ En esta seccion tenemos pequeñas guias o tutoriales para implementar Ansible.
 *Version Ansible: 
 > python3 -m pip show ansible
 
+4. Agregar Autocompletado de comando ansible y configurarlo 
+> python3 -m pip install --user argcomplete
+
+
+
 
