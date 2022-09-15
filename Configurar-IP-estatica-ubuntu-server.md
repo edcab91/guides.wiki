@@ -6,7 +6,4 @@ Pasos para configurar IP estatica en ubuntu server
 3. Modificar y configurar el archivo yaml del netplan
 > nano /etc/netplan/00-installer-config.yaml.org
 
->network:
->   ethernets:
->      eth0: [xxx.xxx.xxx.xxx/xx]
->      routes: 
+<img width="391" alt="Captura de Pantalla 2022-09-15 a la(s) 12 43 09" src="https://user-images.githubusercontent.com/88513110/190448092-fdfe83ff-613d-4630-9d4f-92d25ac07e21.png">
