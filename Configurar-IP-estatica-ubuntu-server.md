@@ -13,4 +13,5 @@ Pasos para configurar IP estatica en ubuntu server
 
 5.sudo netplan apply
 
+Mas informacion: [https://netplan.io/examples/](https://netplan.io/examples/)
 
