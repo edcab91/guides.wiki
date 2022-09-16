@@ -15,3 +15,9 @@ Instrucciones para conectarnos a servidor reemoto sin escribir contraseñas. Est
 
 > Clave con cifrado fuerte:
 `ssh-keygen -t rsa -b 4096`
+
+> La clave se guardara en: 
+
+`.ssh/id_rsa.pub`
+
+
