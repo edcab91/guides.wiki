@@ -1,6 +1,7 @@
 Instrucciones para conectarnos a servidor reemoto sin escribir contraseñas. Este tutorial es utiliza conexiones SSH, generado clave publica y privada RSA en la pc desde la cual queremos conectarnos, y copiando la misma en la pc destino.
 
 1. Verificar si la PC desde la que nos conectamos ya tiene generada la clave publica RSA
+
 `ls -al ~/.ssh/id_*.pub`
 > Si la clave no esxiste veremos  un mensaje como el siguiente:
 
