@@ -11,9 +11,11 @@ Instrucciones para conectarnos a servidor reemoto sin escribir contraseñas. Est
 
 2. Si la clave no existe, generamos una nueva:
 > Clave con cifrado por defecto:
+
 `ssh-keygen -t rsa`
 
 > Clave con cifrado fuerte:
+
 `ssh-keygen -t rsa -b 4096`
 
 > La clave se guardara en: 
