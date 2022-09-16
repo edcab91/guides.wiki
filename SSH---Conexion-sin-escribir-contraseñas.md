@@ -22,4 +22,12 @@ Instrucciones para conectarnos a servidor reemoto sin escribir contraseñas. Est
 
 `.ssh/id_rsa.pub`
 
+3. Copia nuestra llave publica en el host destino: 
 
+`ssh-copy-id remote_username@remote_IP_Address`
+
+4. Ya podemos conectarnos sin claves, siempre que nos conectemos desde el host donde generamos nuestra clave. En el caso de que el paso anterior se haya ejecutado con problemas podemos probar las siguientes opciones: 
+
+`cat ~/.ssh/id_rsa.pub | ssh remote_username@remote_ip_address "mkdir -p ~/.ssh && cat >> ~/.ssh/authorized_keys"`
+
+`*Copiar la llave manualmente`
